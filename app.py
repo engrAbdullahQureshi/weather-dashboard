@@ -298,4 +298,4 @@ else:
     )
 
 st.markdown("---")
-st.caption("Weather Analytics Dashboard  |  Group 101  |  AI620 — Fundamentals of Data Engineering  |  LUMS")
+st.caption("Weather Analytics Dashboard  |  Group 10  |  AI620 — Fundamentals of Data Engineering  |  LUMS")
