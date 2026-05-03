@@ -1,0 +1,17 @@
+# Virtual environment - never push this (too large)
+venv/
+
+# Environment variables - never push (contains secrets)
+.env
+
+# Python cache files - not needed
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code settings
+.vscode/
+
+# Windows junk files
+Thumbs.db
+desktop.ini
